@@ -18,4 +18,10 @@ public class ScheduleEntity {
     private Long id;
 
     private String cronExpression;
+
+    private boolean active = true;
+
+    private String serviceBeanName;
+
+    private String taskName;
 }
